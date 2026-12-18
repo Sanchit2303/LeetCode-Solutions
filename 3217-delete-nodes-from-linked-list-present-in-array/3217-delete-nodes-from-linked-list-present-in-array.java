@@ -14,16 +14,13 @@ class Solution {
         for(int i=0 ; i<nums.length ; i++){
             set.add(nums[i]);
         }
-        while(head!=null){
-            if(set.contains(head.val)){
-                head = head.next;
-            }
-            else{
-                break;
-            }
-        }
-        ListNode temp = head;
-        while(temp != null && temp.next != null){
+        
+        ListNode dummy = new ListNode(0);
+        dummy.next = head;
+
+        ListNode temp = dummy;
+
+        while(temp!=null && temp.next != null){
             if(set.contains(temp.next.val)){
                 temp.next = temp.next.next;
             }
@@ -31,6 +28,7 @@ class Solution {
                 temp = temp.next;
             }
         }
-        return head;
+
+        return dummy.next;
     }
 }
