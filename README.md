@@ -32,6 +32,11 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 ## Linked List
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0061-rotate-list) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+## Recursion
+|  |
+| ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 <!---LeetCode Topics End-->
