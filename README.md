@@ -13,6 +13,7 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 | ------- |
 | [0061-rotate-list](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 ## Sorting
 |  |
 | ------- |
@@ -28,12 +29,14 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 ## Hash Table
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Linked List
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0061-rotate-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Recursion
 |  |
