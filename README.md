@@ -42,9 +42,11 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0050-powx-n](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0050-powx-n) |
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 ## Brainteaser
 |  |
