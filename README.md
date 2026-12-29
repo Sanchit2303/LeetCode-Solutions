@@ -7,6 +7,7 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3842-toggle-light-bulbs](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -65,4 +66,20 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
