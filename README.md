@@ -75,6 +75,7 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 | ------- |
 | [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0112-path-sum](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0112-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -84,12 +85,15 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 | ------- |
 | [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0112-path-sum](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0112-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
