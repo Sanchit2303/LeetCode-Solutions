@@ -73,6 +73,7 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 ## Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -81,5 +82,14 @@ My LeetCode problem-solving journey with solutions and explanations in Java.
 ## Binary Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/Sanchit2303/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
